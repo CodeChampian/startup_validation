@@ -11,6 +11,7 @@ load_dotenv()
 # you can use the @before_kickoff and @after_kickoff decorators
 # https://docs.crewai.com/concepts/crews#example-crew-class-with-decorators
 print(f"API_KEY: {os.getenv("OPEN_ROUTER_API_KEY")}")
+
 llm = LLM(
     api_key = os.getenv("OPEN_ROUTER_API_KEY"),
     model = os.getenv("MODEL"),
